@@ -1,0 +1,23 @@
+** Lists **
+- Lists adalah struktur data berupa Linked List yang berisi data string
+- Lists mirip seperti Array, dimana tiap data yang terdaapt di Lists memiliki nomor index
+- List bisa digunakan untuk membuat Queue (antrian) atau Stack (tumpukan)
+
+** Diagram Linked Lists **
+
+** Lists Commands **
+- Terdapat banyak sekali perintah-perintah yang bisa kita gunakan untuk struktur data List
+- Kita bisa lihat semua perintahnya di halaman dokumentasi :
+- https://redis.io/commands/?group=list
+
+- LPOP : Mengembailkian element pertama dalam list setelah itu menghapusnya
+- RPOP : Mengambil dan menghapus element terakhir dari list
+- LMPOP : Mengambil multiple element dari list setelah itu menghapusnya
+- LPUSH : Menambahkan satu atau lebih element diawal list
+- RPUSH : Menambahkan satau atau lebih element diakhir list
+- LRANG : Mengembalikan rentang element dari list
+- LLEN : Mengembalikan panjang dari list
+
+** NOTE **
+- Queue (antrian) jadi data pertama yang masuk akan keluar pertama atau bisa disebut FIFO (First In First Out)
+- Stack (tumpukan) jadi data terakhir yang masuk akan keluar paling pertam atau bisa disebut LIFO (Last In First Out)

@@ -1,0 +1,28 @@
+** Hashes **
+- Hashes adalah struktur data berbentuk pair (key-value)
+- Dengan mengguakan data Hashes ini, kita bisa menentukan key untuk value yang kita ingin gunakan
+- Berbeda dengan List yang menggunakan inedx, pada Hashes, kita bisa mengguankan key apapun yang kita mau
+
+** Hashes Commands **
+- Terdapat banyak sekali perintah-perintah yang bisa kita gunakan untuk struktur data Hashes
+- Kita bisa lihat semua perintahnya di halaman dokumentasi :
+- https://redis.io/commands/?group=hash
+
+- HDEL : Menghapus satu atau lebih field dan value nya dari sebuah hash
+- HEXISTS : Menentukan apakah field exists dalam hash
+- HEXPIRE : Mengatur expiration untuk field dalam hash menggunakan Unix timestamp (second)
+- HGET : Mengembalikan value dari field sebuah hash
+- HGETALL : Mengembalikan semua field dan value dalam sebuah hash
+- HKEYS : Mengembalikan semua field dalam sebuah hash
+- HLEN : Mengembalikan angka dari field dalam sebuah hash
+- HMGET : Mengembalikan semua value dalam sebuah hash
+- HMSET : Mengatur value untuk multiple fields
+- HSET : Membuat atau memodifikasi value dari field dalma sebuah hash
+- HSETEX : Mengatur value satau atau lebih field dari key hash yang diberikan, dan secara optional mengatur expiratiokn
+
+** Increment & Decrement **
+- Redis memiliki perintah yang bisa digunakan untuk melakukan increment dan decrement pada value yang terdapat pada Hashes
+- Kita bisa menggunakan perintah HINCRBY
+
+** NOTE **
+- Hati-hati ketika kita set data dengan key yang sudah ada maka akan merubah data yang sudah ada

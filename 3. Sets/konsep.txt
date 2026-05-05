@@ -1,0 +1,24 @@
+** Sets **
+- Sets adalah struktur data mirip seperti Lists, namun yang membedakan adalah, pada Sets, isi data harus unik
+- Jika kita memasukkan data yang sebelumnya sudah ada, maka otomatis data tersebut tidak akan diterima
+- Data di Sets itu tidak berurutan sesuai waktu kita memasukkan data ke Sets, jadi kita tidak bisa menjamin urutan data di dalam Sets, hal ini dikarenakan data Sets akan
+
+** Sets Commands **
+- Terdapat banyak sekali perintah-perintah yang bisa kita gunakan untuk struktur data Sets
+- Kita bisa lihat semua perintahnya di halaman dokumentasi :
+- https://redis.io/commands/?group=set
+
+- SADD : Menambahkan satu atau lebih data ke set
+- SCARD : Mengembalikan angka dari data di dalam set
+- SDIFF : Mengembalikan perbedaan dari multiple set
+- SMEMBERS : Mengembalikan semua data dari set
+- SPOP : Mengembalikan satu atau lebih data random dari set setelah itu menghapusnya
+- SRANDMEMBER : Mendapatkan satu atau lebih data random dari set
+- SREM : Menghapus satu atau lebih data dari set
+- SSCAN : Iterasi semua data dari set
+
+** Membandingkan Set **
+- Karena Sets adalah struktur data yang berisi nilai-nilai yang unik, jadi terdapat operasi yang bisa kita gunakan untuk membandingkan antar Sets
+- SDIFF digunakan untuk melihat perbedaan (different) dari Sets pertama dengan Sets lainnya
+- SINTER digunakan untuk melihat kesamaan (intersect) dari beberapa Sets
+- SUNION digunakan untuk melihat gabungan unik (union) dari beberapa Sets

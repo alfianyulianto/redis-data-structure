@@ -1,0 +1,19 @@
+** Sorted Sets **
+- Sorted Sets adalah struktur data mirip Sets, namun datanya diurutkan sesuai nilai score yang kita tentukan
+- Jika terdapat score dengan nilai yang sama, secara otomatis akan diurutkan secara lexicographically
+- Dalam Sorted Sets, data dikatakan unik jika Value dan Score nya sama, artinya kita masih bisa menambahkan Value sama, jika Score nya berbeda
+- Score bernilai number, dan diurutkan secara ascending (dari terkecil ke terbesar)
+
+** Sorted Sets Commands **
+- Terdapat banyak sekali perintah-perintah yang bisa kita gunakan untuk struktur data Hashes
+- Kita bisa lihat semua perintahnya di halaman dokumentasi :
+- https://redis.io/commands/?group=sorted-set
+
+- ZADD : Menambah satu atau lebih data ke sorted set, atau merubah score
+- ZCARD : Mengembalikan angka dari data sorted set
+- ZCOUNT : Mengembalikan jumlah data yang terurut dalam satu range
+- ZDIFF : Mengembalikan perbedaan antara multipe sorted set
+- ZINCRBY : Menaikan score dari sorted set
+- ZMSCORE : Mengembalikan score dari satau atau lebih data dalam sorted set
+- ZPOPMAX : Mengembalikan score terbesar dari data di sorted set lalu setela itu menghapusnya
+- ZPOPMIN : Mengembalikan score terkecil dari data di sorted set lalu setela itu menghapusnya
